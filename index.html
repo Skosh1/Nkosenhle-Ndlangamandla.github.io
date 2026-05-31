@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of a Computer Science student from Eswatini — aspiring software developer." />
+  <title>Nkosenhle Ndlangamandla — Portfolio</title>
+
+  <!-- Google Fonts: Playfair Display (display) + DM Mono (code/accent) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <nav id="navbar" aria-label="Main navigation">
+    <div class="nav-inner">
+      <!-- Logo / monogram -->
+      <a href="#home" class="nav-logo" aria-label="Home">
+        <span class="logo-bracket">[</span>NN<span class="logo-bracket">]</span>
+      </a>
+
+      <!-- Desktop nav links -->
+      <ul class="nav-links" role="list">
+        <li><a href="#about"    class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#cv"       class="nav-link">CV</a></li>
+        <li><a href="#contact"  class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Mobile hamburger toggle -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile drawer -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <ul role="list">
+        <li><a href="#about"    class="mob-link">About</a></li>
+        <li><a href="#projects" class="mob-link">Projects</a></li>
+        <li><a href="#cv"       class="mob-link">CV</a></li>
+        <li><a href="#contact"  class="mob-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section id="home" class="hero" aria-label="Hero">
+    <!-- Decorative background grid -->
+    <div class="hero-grid" aria-hidden="true"></div>
+
+    <!-- Floating orb blur accent -->
+    <div class="hero-orb" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <!-- Small eyebrow label -->
+      <p class="hero-eyebrow fade-up">
+        <span class="dot"></span> Based in Eswatini
+      </p>
+
+      <!-- Main heading -->
+      <h1 class="hero-name fade-up delay-1">
+        Nkosenhle<br /><em>Ndlangamandla.</em>
+      </h1>
+
+      <!-- Role / title -->
+      <p class="hero-title fade-up delay-2">
+        Computer Science Student &amp; Aspiring Software Developer
+      </p>
+
+      <!-- Tagline -->
+      <p class="hero-tagline fade-up delay-3">
+        I build thoughtful software — from AI models to web systems —<br class="br-hide" />
+        turning real-world problems into elegant solutions.
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="hero-cta fade-up delay-4">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="cv.pdf" download class="btn btn-outline">Download CV</a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-hint fade-up delay-5" aria-hidden="true">
+      <span class="scroll-line"></span>
+      <span class="scroll-label">scroll</span>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       ABOUT SECTION
+  ============================================================ -->
+  <section id="about" class="section about-section" aria-label="About me">
+    <div class="container">
+
+      <!-- Section header -->
+      <div class="section-header">
+        <span class="section-tag">01 — About</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+
+      <div class="about-grid">
+
+        <!-- Profile image -->
+        <div class="about-image-wrap reveal">
+          <div class="profile-img-placeholder" aria-label="Profile photo placeholder">
+            <!-- SVG silhouette placeholder -->
+            <svg viewBox="0 0 200 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="100" cy="75" r="45" fill="var(--accent-muted)"/>
+              <ellipse cx="100" cy="200" rx="70" ry="50" fill="var(--accent-muted)"/>
+            </svg>
+            <span class="img-label"><img src="images/nkosenhle.jpeg" alt="Nkosenhle"></span>
+          </div>
+        </div>
+
+        <!-- Bio + skills -->
+        <div class="about-text reveal delay-1">
+          <p class="about-bio">
+            Hi! I'm a final-year Computer Science student at the University of Eswatini, passionate about using technology to solve real problems. I've worked on projects spanning web development, AI/ML, and systems integration — and I'm always looking for the next challenge.
+          </p>
+          <p class="about-bio">
+            When I'm not coding, you'll find me exploring data science competitions on Zindi, contributing to open source, or learning about emerging technologies that could make a difference in Southern Africa.
+          </p>
+
+          <!-- Skills -->
+          <div class="skills-block">
+            <h3 class="skills-heading">Skills &amp; Tools</h3>
+            <div class="skills-grid">
+              <span class="skill-badge">HTML &amp; CSS</span>
+              <span class="skill-badge">JavaScript</span>
+              <span class="skill-badge">Python</span>
+              <span class="skill-badge">PHP</span>
+              <span class="skill-badge">MySQL</span>
+              <span class="skill-badge">AI / Machine Learning</span>
+              <span class="skill-badge">Web Development</span>
+              <span class="skill-badge">REST APIs</span>
+              <span class="skill-badge">Git &amp; GitHub</span>
+              <span class="skill-badge">Linux / CLI</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       PROJECTS SECTION
+  ============================================================ -->
+  <section id="projects" class="section projects-section" aria-label="Projects">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-tag">02 — Work</span>
+        <h2 class="section-title">Selected Projects</h2>
+        <p class="section-sub">A few things I've built — real systems, real impact.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project Card 1 -->
+        <article class="project-card reveal" aria-label="Revenue Appeals Tribunal Case Management System">
+          <div class="card-inner">
+            <div class="card-top">
+              <div class="card-num" aria-hidden="true">01</div>
+              <div class="card-tags">
+                <span class="tag">PHP</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">JavaScript</span>
+              </div>
+            </div>
+            <h3 class="card-title">Revenue Appeals Tribunal<br />Case Management System</h3>
+            <p class="card-desc">
+              A full-stack web application built for the Revenue Appeals Tribunal of Eswatini to digitise and manage legal case submissions, hearings scheduling, and document storage — replacing a paper-based workflow.
+            </p>
+            <div class="card-footer">
+              <a href="https://github.com/yourusername/rat-cms" target="_blank" rel="noopener noreferrer" class="card-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                GitHub
+              </a>
+              <a href="#" class="card-btn card-btn-demo">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </div>
+          <div class="card-accent-line" aria-hidden="true"></div>
+        </article>
+
+        <!-- Project Card 2 -->
+        <article class="project-card reveal delay-1" aria-label="SMS Gateway System">
+          <div class="card-inner">
+            <div class="card-top">
+              <div class="card-num" aria-hidden="true">02</div>
+              <div class="card-tags">
+                <span class="tag">Android</span>
+                <span class="tag">Java</span>
+                <span class="tag">PHP</span>
+                <span class="tag">REST API</span>
+              </div>
+            </div>
+            <h3 class="card-title">SMS Gateway System<br />via Android &amp; PHP</h3>
+            <p class="card-desc">
+              An SMS gateway that uses an Android device as a modem, bridged to a PHP backend. Enables bulk SMS sending for local businesses and institutions without costly commercial SMS APIs — ideal for low-cost, offline-resilient communication.
+            </p>
+            <div class="card-footer">
+              <a href="https://github.com/yourusername/sms-gateway" target="_blank" rel="noopener noreferrer" class="card-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+          <div class="card-accent-line" aria-hidden="true"></div>
+        </article>
+
+        <!-- Project Card 3 -->
+        <article class="project-card reveal delay-2" aria-label="Inflation Prediction Model">
+          <div class="card-inner">
+            <div class="card-top">
+              <div class="card-num" aria-hidden="true">03</div>
+              <div class="card-tags">
+                <span class="tag">Python</span>
+                <span class="tag">scikit-learn</span>
+                <span class="tag">Pandas</span>
+                <span class="tag">Zindi</span>
+              </div>
+            </div>
+            <h3 class="card-title">Inflation Prediction<br />Model (AI / Zindi)</h3>
+            <p class="card-desc">
+              A machine learning model built for a Zindi data science challenge, predicting inflation trends using economic indicators for African markets. Involved feature engineering, time-series analysis, and ensemble modelling techniques.
+            </p>
+            <div class="card-footer">
+              <a href="https://github.com/yourusername/inflation-model" target="_blank" rel="noopener noreferrer" class="card-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                GitHub
+              </a>
+              <a href="https://zindi.africa" target="_blank" rel="noopener noreferrer" class="card-btn card-btn-demo">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Zindi
+              </a>
+            </div>
+          </div>
+          <div class="card-accent-line" aria-hidden="true"></div>
+        </article>
+
+      </div><!-- /projects-grid -->
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       CV / RESUME SECTION
+  ============================================================ -->
+  <section id="cv" class="section cv-section" aria-label="CV and Resume">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-tag">03 — CV</span>
+        <h2 class="section-title">Résumé</h2>
+      </div>
+
+      <div class="cv-layout">
+
+        <!-- CV summary cards -->
+        <div class="cv-summary reveal">
+          <div class="cv-item">
+            <span class="cv-icon" aria-hidden="true">🎓</span>
+            <div>
+              <h4>BSc Computer Science</h4>
+              <p>University of Eswatini &mdash; Expected 2025</p>
+            </div>
+          </div>
+          <div class="cv-item">
+            <span class="cv-icon" aria-hidden="true">💼</span>
+            <div>
+              <h4>Software Developer Intern</h4>
+              <p>Revenue Appeals Tribunal &mdash; 2024</p>
+            </div>
+          </div>
+          <div class="cv-item">
+            <span class="cv-icon" aria-hidden="true">🏆</span>
+            <div>
+              <h4>Zindi Data Science Competitor</h4>
+              <p>Inflation Forecasting Challenge &mdash; 2024</p>
+            </div>
+          </div>
+          <div class="cv-item">
+            <span class="cv-icon" aria-hidden="true">📡</span>
+            <div>
+              <h4>Systems Integration Project</h4>
+              <p>SMS Gateway System &mdash; 2023</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Download CTA box -->
+        <div class="cv-download-box reveal delay-1">
+          <p class="cv-dl-label">Full résumé</p>
+          <h3 class="cv-dl-heading">Want the complete<br />picture?</h3>
+          <p class="cv-dl-text">Download my CV for a full overview of my education, projects, skills, and contact details in one document.</p>
+          <a href="cv.pdf" download class="btn btn-primary cv-dl-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download CV (PDF)
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       CONTACT SECTION
+  ============================================================ -->
+  <section id="contact" class="section contact-section" aria-label="Contact">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-tag">04 — Contact</span>
+        <h2 class="section-title">Let's Talk</h2>
+        <p class="section-sub">Open to internships, freelance work, and interesting collaborations.</p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Contact info -->
+        <div class="contact-info reveal">
+          <a href="mailto:nkosenhleskoshh+@email.com" class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg>
+            </span>
+            <span>nkosenhleskoshh@email.com</span>
+          </a>
+          <a href="https://wa.me/26876643127" target="_blank" rel="noopener noreferrer" class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.557 4.126 1.532 5.862L0 24l6.293-1.506A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.9 0-3.694-.497-5.253-1.367l-.377-.218-3.736.895.928-3.628-.239-.381A9.944 9.944 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+            </span>
+            <span>+268 7664 3127</span>
+          </a>
+          <a href="https://github.com/Skosh1" target="_blank" rel="noopener noreferrer" class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </span>
+            <span>Nkosenhle</span>
+          </a>
+          <a href="https://www.linkedin.com/in/nkosenhle-ndlangamandla-6413a3261" target="_blank" rel="noopener noreferrer" class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </span>
+            <span>Nkosenhle Ndlangamandla</span>
+          </a>
+        </div>
+
+        <!-- Contact form -->
+        <form class="contact-form reveal delay-1" id="contactForm" novalidate aria-label="Contact form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="What would you like to discuss?" required></textarea>
+          </div>
+          <!-- Form status (shown after submit attempt) -->
+          <div class="form-status" id="formStatus" aria-live="polite"></div>
+          <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <p class="footer-copy">&copy; <span id="year"></span> Nkosenhle Ndlangamandla. All rights reserved.</p>
+
+      <div class="footer-social">
+        <a href="https://github.com/Skosh1" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/nkosenhle-ndlangamandla-6413a3261" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
